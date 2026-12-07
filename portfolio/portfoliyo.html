@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Rivera | Web Developer Portfolio</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Google Font -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    .font-mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 selection:bg-indigo-500 selection:text-white">
+
+  <!-- Navigation Bar -->
+  <nav class="sticky top-0 z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        
+        <!-- Logo -->
+        <a href="#home" class="flex items-center gap-2 text-lg font-bold tracking-tight text-white group">
+          <span class="text-indigo-400 font-mono">&lt;</span>
+          <span class="group-hover:text-indigo-400 transition">DevPortfolio</span>
+          <span class="text-indigo-400 font-mono">/&gt;</span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+          <a href="#about" class="hover:text-indigo-400 transition">About</a>
+          <a href="#skills" class="hover:text-indigo-400 transition">Skills</a>
+          <a href="#projects" class="hover:text-indigo-400 transition">Projects</a>
+          <a href="#experience" class="hover:text-indigo-400 transition">Experience</a>
+          <a href="#contact" class="hover:text-indigo-400 transition">Contact</a>
+          <a href="#contact" class="px-4 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-semibold transition text-xs tracking-wide">
+            Hire Me
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobileMenuBtn" class="md:hidden p-2 text-slate-400 hover:text-white focus:outline-none">
+          <i data-lucide="menu" id="menuIcon" class="w-6 h-6"></i>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden border-b border-slate-800 bg-slate-900/95 px-4 pt-2 pb-4 space-y-3 text-sm">
+      <a href="#about" class="block py-1.5 text-slate-300 hover:text-indigo-400">About</a>
+      <a href="#skills" class="block py-1.5 text-slate-300 hover:text-indigo-400">Skills</a>
+      <a href="#projects" class="block py-1.5 text-slate-300 hover:text-indigo-400">Projects</a>
+      <a href="#experience" class="block py-1.5 text-slate-300 hover:text-indigo-400">Experience</a>
+      <a href="#contact" class="block py-1.5 text-slate-300 hover:text-indigo-400">Contact</a>
+      <a href="#contact" class="block text-center w-full py-2 bg-indigo-600 rounded-lg text-white font-medium">Hire Me</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="py-20 sm:py-32 relative overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-indigo-950/60 border border-indigo-800/50 text-indigo-300 text-xs font-mono font-medium mb-6">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Available for Junior & Full-Time Roles
+        </div>
+
+        <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight">
+          Hi, I'm <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-cyan-400">Alex Rivera</span>.<br />
+          I build modern, performant web applications.
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-400 mb-8 leading-relaxed">
+          Passionate Web Developer specialized in crafting responsive, accessible, and clean digital experiences. Focused on React, TypeScript, Node.js, and modern CSS architecture.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-4">
+          <a href="#projects" class="px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm transition shadow-lg shadow-indigo-600/30">
+            View My Projects
+          </a>
+          <a href="#contact" class="px-6 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-semibold text-sm transition flex items-center gap-2">
+            <i data-lucide="mail" class="w-4 h-4"></i>
+            Contact Me
+          </a>
+        </div>
+
+        <!-- Social Icons -->
+        <div class="flex items-center gap-4 mt-10 text-slate-400">
+          <a href="https://github.com" target="_blank" class="p-2 bg-slate-900 hover:bg-slate-800 rounded-lg border border-slate-800 hover:text-white transition" title="GitHub">
+            <i data-lucide="github" class="w-5 h-5"></i>
+          </a>
+          <a href="https://linkedin.com" target="_blank" class="p-2 bg-slate-900 hover:bg-slate-800 rounded-lg border border-slate-800 hover:text-white transition" title="LinkedIn">
+            <i data-lucide="linkedin" class="w-5 h-5"></i>
+          </a>
+          <a href="mailto:alex.rivera@example.com" class="p-2 bg-slate-900 hover:bg-slate-800 rounded-lg border border-slate-800 hover:text-white transition" title="Email">
+            <i data-lucide="mail" class="w-5 h-5"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-16 bg-slate-900/50 border-t border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        
+        <div>
+          <span class="text-xs font-mono text-indigo-400 uppercase tracking-widest font-semibold">About Me</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1 mb-4">Dedicated to crafting clean code and delightful UX</h2>
+          <p class="text-sm sm:text-base text-slate-400 mb-4 leading-relaxed">
+            I am a web developer with hands-on experience designing and deploying interactive frontends and scalable backend APIs. I love transforming complex requirements into simple, elegant, user-friendly solutions.
+          </p>
+          <p class="text-sm sm:text-base text-slate-400 leading-relaxed">
+            When I'm not writing code, I enjoy exploring new tech stacks, participating in open-source projects, and learning best practices for SEO, accessibility (a11y), and web performance.
+          </p>
+        </div>
+
+        <!-- Quick Stats Cards -->
+        <div class="grid grid-cols-2 gap-4">
+          <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800">
+            <div class="text-3xl font-extrabold text-indigo-400 mb-1">15+</div>
+            <div class="text-xs text-slate-400 font-medium">Projects Built & Deployed</div>
+          </div>
+          <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800">
+            <div class="text-3xl font-extrabold text-cyan-400 mb-1">100%</div>
+            <div class="text-xs text-slate-400 font-medium">Responsive & Accessible</div>
+          </div>
+          <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800">
+            <div class="text-3xl font-extrabold text-emerald-400 mb-1">2+</div>
+            <div class="text-xs text-slate-400 font-medium">Years Practical Coding</div>
+          </div>
+          <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800">
+            <div class="text-3xl font-extrabold text-amber-400 mb-1">24/7</div>
+            <div class="text-xs text-slate-400 font-medium">Problem-Solving Mindset</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-mono text-indigo-400 uppercase tracking-widest font-semibold">Tech Stack</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Skills & Technologies</h2>
+        <p class="text-slate-400 text-sm mt-2">Tools and technologies I use to build modern digital products.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Frontend -->
+        <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800/80">
+          <div class="w-10 h-10 rounded-xl bg-indigo-950 border border-indigo-800 flex items-center justify-center text-indigo-400 mb-4">
+            <i data-lucide="layout" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-white text-base mb-3">Frontend Development</h3>
+          <div class="flex flex-wrap gap-2 text-xs">
+            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300">HTML5</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300">CSS3 / Tailwind</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300">JavaScript (ES6+)</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300">React.js</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300">TypeScript</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300">Next.js</span>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800/80">
+          <div class="w-10 h-10 rounded-xl bg-cyan-950 border border-cyan-800 flex items-center justify-center text-cyan-400 mb-4">
+            <i data-lucide="server" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-white text-base mb-3">Backend & Database</h3>
+          <div class="flex flex-wrap gap-2 text-xs">
+            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300">Node.js</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300">Express.js</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300">RESTful APIs</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300">PostgreSQL</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300">MongoDB</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300">Firebase</span>
+          </div>
+        </div>
+
+        <!-- Tools & Workflow -->
+        <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800/80">
+          <div class="w-10 h-10 rounded-xl bg-purple-950 border border-purple-800 flex items-center justify-center text-purple-400 mb-4">
+            <i data-lucide="wrench" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-white text-base mb-3">Tools & Workflow</h3>
+          <div class="flex flex-wrap gap-2 text-xs">
+            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300">Git & GitHub</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300">VS Code</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300">Postman</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300">Vercel / Netlify</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300">Docker Basics</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300">Figma to Code</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-16 bg-slate-900/50 border-t border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-mono text-indigo-400 uppercase tracking-widest font-semibold">Portfolio</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Featured Projects</h2>
+        <p class="text-slate-400 text-sm mt-2">Real projects demonstrating frontend and full-stack capabilities.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Project 1 -->
+        <div class="bg-slate-900 rounded-2xl border border-slate-800 overflow-hidden flex flex-col justify-between hover:border-slate-700 transition duration-300 group">
+          <div class="relative overflow-hidden aspect-video bg-slate-950">
+            <img 
+              src="https://images.unsplash.com/photo-1557821552-17105176677c?auto=format&fit=crop&w=600&q=80" 
+              alt="E-Commerce Platform" 
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+            />
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-white text-lg mb-2">E-Commerce Web App</h3>
+              <p class="text-slate-400 text-xs leading-relaxed mb-4">
+                Full-featured storefront with responsive catalog, instant search filtering, cart drawer state management, and Stripe checkout simulation.
+              </p>
+              <div class="flex flex-wrap gap-1.5 mb-6 text-[11px] font-mono">
+                <span class="px-2 py-0.5 rounded bg-indigo-950 text-indigo-300 border border-indigo-800/50">React</span>
+                <span class="px-2 py-0.5 rounded bg-indigo-950 text-indigo-300 border border-indigo-800/50">Tailwind</span>
+                <span class="px-2 py-0.5 rounded bg-indigo-950 text-indigo-300 border border-indigo-800/50">Node.js</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-3 pt-3 border-t border-slate-800 text-xs font-semibold">
+              <a href="#" class="text-indigo-400 hover:text-indigo-300 flex items-center gap-1 transition">
+                <span>Live Demo</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </a>
+              <a href="https://github.com" target="_blank" class="text-slate-400 hover:text-white flex items-center gap-1 transition">
+                <span>Source Code</span>
+                <i data-lucide="github" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="bg-slate-900 rounded-2xl border border-slate-800 overflow-hidden flex flex-col justify-between hover:border-slate-700 transition duration-300 group">
+          <div class="relative overflow-hidden aspect-video bg-slate-950">
+            <img 
+              src="https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?auto=format&fit=crop&w=600&q=80" 
+              alt="Kanban Task Management App" 
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+            />
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-white text-lg mb-2">Kanban Productivity Tool</h3>
+              <p class="text-slate-400 text-xs leading-relaxed mb-4">
+                Interactive project board with drag-and-drop task organisation, priority labels, subtask tracking, and local storage data persistence.
+              </p>
+              <div class="flex flex-wrap gap-1.5 mb-6 text-[11px] font-mono">
+                <span class="px-2 py-0.5 rounded bg-indigo-950 text-indigo-300 border border-indigo-800/50">JavaScript</span>
+                <span class="px-2 py-0.5 rounded bg-indigo-950 text-indigo-300 border border-indigo-800/50">Drag & Drop API</span>
+                <span class="px-2 py-0.5 rounded bg-indigo-950 text-indigo-300 border border-indigo-800/50">CSS Grid</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-3 pt-3 border-t border-slate-800 text-xs font-semibold">
+              <a href="#" class="text-indigo-400 hover:text-indigo-300 flex items-center gap-1 transition">
+                <span>Live Demo</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </a>
+              <a href="https://github.com" target="_blank" class="text-slate-400 hover:text-white flex items-center gap-1 transition">
+                <span>Source Code</span>
+                <i data-lucide="github" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="bg-slate-900 rounded-2xl border border-slate-800 overflow-hidden flex flex-col justify-between hover:border-slate-700 transition duration-300 group">
+          <div class="relative overflow-hidden aspect-video bg-slate-950">
+            <img 
+              src="https://images.unsplash.com/photo-1592210454359-9043f067919b?auto=format&fit=crop&w=600&q=80" 
+              alt="Weather & Air Quality Dashboard" 
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+            />
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-white text-lg mb-2">Weather & Forecast Hub</h3>
+              <p class="text-slate-400 text-xs leading-relaxed mb-4">
+                Real-time weather analytics app leveraging OpenWeatherMap API, geolocation, 7-day temperature trends, and custom animated weather status icons.
+              </p>
+              <div class="flex flex-wrap gap-1.5 mb-6 text-[11px] font-mono">
+                <span class="px-2 py-0.5 rounded bg-indigo-950 text-indigo-300 border border-indigo-800/50">TypeScript</span>
+                <span class="px-2 py-0.5 rounded bg-indigo-950 text-indigo-300 border border-indigo-800/50">REST APIs</span>
+                <span class="px-2 py-0.5 rounded bg-indigo-950 text-indigo-300 border border-indigo-800/50">Chart.js</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-3 pt-3 border-t border-slate-800 text-xs font-semibold">
+              <a href="#" class="text-indigo-400 hover:text-indigo-300 flex items-center gap-1 transition">
+                <span>Live Demo</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </a>
+              <a href="https://github.com" target="_blank" class="text-slate-400 hover:text-white flex items-center gap-1 transition">
+                <span>Source Code</span>
+                <i data-lucide="github" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience & Education Section -->
+  <section id="experience" class="py-16">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="text-xs font-mono text-indigo-400 uppercase tracking-widest font-semibold">Background</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Experience & Education</h2>
+      </div>
+
+      <div class="space-y-6">
+        <!-- Experience Item -->
+        <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <div class="text-xs font-mono text-indigo-400">2024 — Present</div>
+            <h3 class="text-base font-bold text-white mt-1">Frontend Developer Intern / Freelance</h3>
+            <p class="text-xs text-slate-400 mt-0.5">TechSpark Studio</p>
+            <p class="text-xs text-slate-300 mt-2 leading-relaxed">
+              Constructed high-speed landing pages, resolved cross-browser layout inconsistencies, and connected third-party REST endpoints.
+            </p>
+          </div>
+          <span class="self-start sm:self-center px-3 py-1 rounded-full text-xs font-medium bg-indigo-950 border border-indigo-800 text-indigo-300">
+            Work Experience
+          </span>
+        </div>
+
+        <!-- Education Item -->
+        <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <div class="text-xs font-mono text-cyan-400">2021 — 2024</div>
+            <h3 class="text-base font-bold text-white mt-1">B.S. in Computer Science / Web Development</h3>
+            <p class="text-xs text-slate-400 mt-0.5">State University of Technology</p>
+            <p class="text-xs text-slate-300 mt-2 leading-relaxed">
+              Coursework in Data Structures, Database Systems, Software Engineering, and Modern Web Development.
+            </p>
+          </div>
+          <span class="self-start sm:self-center px-3 py-1 rounded-full text-xs font-medium bg-cyan-950 border border-cyan-800 text-cyan-300">
+            Degree
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-16 bg-slate-900/50 border-t border-slate-800/80">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-xl mx-auto mb-10">
+        <span class="text-xs font-mono text-indigo-400 uppercase tracking-widest font-semibold">Get In Touch</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Let's Work Together</h2>
+        <p class="text-slate-400 text-sm mt-2">
+          Interested in hiring me or discussing an opportunity? Drop me a message and I will reply within 24 hours.
+        </p>
+      </div>
+
+      <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800 shadow-xl">
+        <form id="contactForm" class="space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-xs font-medium text-slate-300 mb-1.5">Your Name</label>
+              <input 
+                type="text" 
+                required 
+                placeholder="e.g. John Doe"
+                class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-indigo-500 transition"
+              />
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-slate-300 mb-1.5">Your Email</label>
+              <input 
+                type="email" 
+                required 
+                placeholder="e.g. john@company.com"
+                class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-indigo-500 transition"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-medium text-slate-300 mb-1.5">Subject</label>
+            <input 
+              type="text" 
+              required 
+              placeholder="e.g. Web Developer Job Opportunity"
+              class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-indigo-500 transition"
+            />
+          </div>
+
+          <div>
+            <label class="block text-xs font-medium text-slate-300 mb-1.5">Message</label>
+            <textarea 
+              rows="4" 
+              required 
+              placeholder="Tell me about your team or project..."
+              class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-indigo-500 transition"
+            ></textarea>
+          </div>
+
+          <button 
+            type="submit" 
+            class="w-full sm:w-auto px-8 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm transition shadow-lg shadow-indigo-600/30 flex items-center justify-center gap-2"
+          >
+            <span>Send Message</span>
+            <i data-lucide="send" class="w-4 h-4"></i>
+          </button>
+        </form>
+
+        <div id="formSuccess" class="hidden mt-4 p-4 rounded-xl bg-emerald-950/60 border border-emerald-800 text-emerald-300 text-xs text-center font-medium">
+          ✅ Thank you! Your message has been sent successfully.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8 border-t border-slate-900 bg-slate-950 text-slate-500 text-xs">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        &copy; 2026 Alex Rivera. Built for web developer roles.
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="#home" class="hover:text-slate-300 transition">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Initialize Lucide Icons
+    lucide.createIcons();
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu on link click
+    document.querySelectorAll('#mobileMenu a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Form Submission Feedback
+    const contactForm = document.getElementById('contactForm');
+    const formSuccess = document.getElementById('formSuccess');
+
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      formSuccess.classList.remove('hidden');
+      contactForm.reset();
+      setTimeout(() => {
+        formSuccess.classList.add('hidden');
+      }, 5000);
+    });
+  </script>
+</body>
+</html>

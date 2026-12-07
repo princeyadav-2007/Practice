@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PixelGearX — Level Up Your Setup</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <!-- Existing project styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Landing-page-only styles (scoped so they never touch style.css) -->
+  <style>
+    /* ============================================================
+       LANDING PAGE SCOPED STYLES
+       All selectors prefixed with .lp- so nothing else breaks.
+       ============================================================ */
+
+    /* Give the page room for the fixed navbar (matches desktop height) */
+    body {
+      padding-top: 100px;
+      overflow-x: hidden;
+    }
+
+    /* ---------- HERO ---------- */
+    .lp-hero {
+      position: relative;
+      min-height: calc(100vh - 100px);
+      display: flex;
+      align-items: center;
+      padding: 40px 5% 60px;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(109, 0, 255, 0.18), transparent 45%),
+        radial-gradient(circle at 85% 80%, rgba(0, 191, 255, 0.14), transparent 45%),
+        #0B0F19;
+    }
+
+    /* Animated floating glow blobs */
+    .lp-hero::before,
+    .lp-hero::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .lp-hero::before {
+      width: 400px;
+      height: 400px;
+      background: rgba(109, 0, 255, 0.35);
+      top: -80px;
+      left: -120px;
+      animation: lp-float 12s ease-in-out infinite;
+    }
+
+    .lp-hero::after {
+      width: 350px;
+      height: 350px;
+      background: rgba(0, 191, 255, 0.28);
+      bottom: -100px;
+      right: -100px;
+      animation: lp-float 15s ease-in-out infinite reverse;
+    }
+
+    @keyframes lp-float {
+
+      0%,
+      100% {
+        transform: translate(0, 0) scale(1);
+      }
+
+      50% {
+        transform: translate(30px, -30px) scale(1.1);
+      }
+    }
+
+    .lp-hero-inner {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      width: 100%;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .lp-hero-text {
+      animation: lp-slideIn 0.8s ease both;
+    }
+
+    @keyframes lp-slideIn {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Badge above headline */
+    .lp-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 18px;
+      margin-bottom: 22px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #00BFFF;
+      background: rgba(0, 191, 255, 0.08);
+      border: 1px solid rgba(0, 191, 255, 0.4);
+      box-shadow: 0 0 15px rgba(0, 191, 255, 0.25);
+    }
+
+    .lp-badge i {
+      font-size: 12px;
+      animation: lp-blink 1.5s ease-in-out infinite;
+    }
+
+    @keyframes lp-blink {
+
+      0%,
+      100% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 0.4;
+      }
+    }
+
+    /* Main heading */
+    .lp-headline {
+      font-size: clamp(2.2rem, 5vw, 4.8rem);
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: 2px;
+      margin-bottom: 24px;
+    }
+
+    .lp-headline .lp-grad {
+      background: linear-gradient(120deg, #00BFFF, #7B2CFF, #D000FF);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .lp-headline .lp-red {
+      background: linear-gradient(120deg, #ff3d3d, #b30000);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Sub text */
+    .lp-sub {
+      font-size: clamp(1rem, 1.4vw, 1.15rem);
+      color: #aaa;
+      line-height: 1.7;
+      max-width: 520px;
+      margin-bottom: 32px;
+    }
+
+    .lp-sub strong {
+      color: #fff;
+    }
+
+    /* CTA buttons */
+    .lp-cta-row {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+
+    .lp-btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 15px 32px;
+      border: none;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 700;
+      color: #fff;
+      cursor: pointer;
+      background: linear-gradient(135deg, #00BFFF, #7B2CFF, #D000FF);
+      box-shadow: 0 8px 25px rgba(123, 44, 255, 0.45);
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+
+    .lp-btn-primary:hover {
+      transform: translateY(-4px) scale(1.03);
+      box-shadow: 0 12px 35px rgba(123, 44, 255, 0.65);
+      color: #fff;
+    }
+
+    .lp-btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 15px 32px;
+      border: 2px solid rgba(139, 44, 255, 0.6);
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 700;
+      color: #fff;
+      cursor: pointer;
+      background: transparent;
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+
+    .lp-btn-ghost:hover {
+      transform: translateY(-4px);
+      background: rgba(139, 44, 255, 0.15);
+      box-shadow: 0 0 20px rgba(139, 44, 255, 0.4);
+      color: #fff;
+    }
+
+    /* Mini stats row */
+    .lp-stats {
+      display: flex;
+      gap: 35px;
+      flex-wrap: wrap;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .lp-stat-num {
+      font-size: 26px;
+      font-weight: 900;
+      color: #00BFFF;
+      line-height: 1;
+    }
+
+    .lp-stat-lbl {
+      font-size: 12px;
+      color: #888;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-top: 4px;
+    }
+
+    /* ---------- HERO IMAGE SIDE ---------- */
+    .lp-hero-visual {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: lp-slideIn 0.8s ease 0.2s both;
+    }
+
+    .lp-visual-card {
+      position: relative;
+      width: 100%;
+      max-width: 480px;
+      aspect-ratio: 1 / 1;
+      border-radius: 24px;
+      background:
+        radial-gradient(circle at 50% 40%, rgba(123, 44, 255, 0.35), transparent 70%),
+        linear-gradient(145deg, #14101f, #0a0a14);
+      border: 1px solid rgba(139, 44, 255, 0.3);
+      box-shadow:
+        0 20px 60px rgba(109, 0, 255, 0.35),
+        inset 0 0 60px rgba(0, 191, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .lp-visual-card img {
+      width: 85%;
+      height: auto;
+      object-fit: contain;
+      filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.5));
+      animation: lp-hover 6s ease-in-out infinite;
+    }
+
+    @keyframes lp-hover {
+
+      0%,
+      100% {
+        transform: translateY(0) rotate(-2deg);
+      }
+
+      50% {
+        transform: translateY(-20px) rotate(2deg);
+      }
+    }
+
+    /* Orbiting ring */
+    .lp-visual-card::before {
+      content: "";
+      position: absolute;
+      inset: 12%;
+      border: 1px dashed rgba(0, 191, 255, 0.25);
+      border-radius: 50%;
+      animation: lp-spin 25s linear infinite;
+    }
+
+    @keyframes lp-spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    /* Floating price tag */
+    .lp-float-tag {
+      position: absolute;
+      padding: 10px 16px;
+      border-radius: 12px;
+      background: rgba(8, 11, 18, 0.9);
+      border: 1px solid rgba(0, 191, 255, 0.4);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 0 20px rgba(0, 191, 255, 0.3);
+      backdrop-filter: blur(8px);
+      z-index: 3;
+      animation: lp-hover 4s ease-in-out infinite;
+    }
+
+    .lp-float-tag.t1 {
+      top: 8%;
+      left: -5%;
+      animation-delay: 0s;
+    }
+
+    .lp-float-tag.t2 {
+      bottom: 15%;
+      right: -8%;
+      animation-delay: 1s;
+      border-color: rgba(255, 39, 127, 0.5);
+      box-shadow: 0 0 20px rgba(255, 39, 127, 0.35);
+    }
+
+    .lp-float-tag span {
+      color: #00BFFF;
+      font-weight: 800;
+    }
+
+    .lp-float-tag.t2 span {
+      color: #ff277f;
+    }
+
+    /* ---------- TRUST STRIP ---------- */
+    .lp-trust {
+      background: #05060a;
+      padding: 40px 5%;
+      border-top: 1px solid rgba(109, 0, 255, 0.25);
+      border-bottom: 1px solid rgba(109, 0, 255, 0.25);
+    }
+
+    .lp-trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .lp-trust-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 18px;
+      border-radius: 12px;
+      background: rgba(21, 26, 38, 0.6);
+      border: 1px solid rgba(109, 0, 255, 0.2);
+      transition: all 0.3s ease;
+    }
+
+    .lp-trust-item:hover {
+      transform: translateY(-4px);
+      border-color: rgba(139, 44, 255, 0.6);
+      box-shadow: 0 8px 20px rgba(109, 0, 255, 0.25);
+    }
+
+    .lp-trust-item i {
+      font-size: 26px;
+      color: #8b35ff;
+      text-shadow: 0 0 12px rgba(109, 0, 255, 0.7);
+    }
+
+    .lp-trust-item h4 {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .lp-trust-item p {
+      margin: 3px 0 0;
+      font-size: 12px;
+      color: #888;
+    }
+
+    /* ---------- FEATURED PRODUCTS ---------- */
+    .lp-featured {
+      padding: 80px 5%;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .lp-section-head {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .lp-section-tag {
+      display: inline-block;
+      color: #8b2cff;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .lp-section-title {
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+      font-weight: 900;
+      color: #fff;
+      margin-bottom: 12px;
+    }
+
+    .lp-section-title i {
+      color: #8b2cff;
+    }
+
+    .lp-section-sub {
+      color: #888;
+      font-size: 16px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .lp-product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+    }
+
+    /* Product card (self-contained) */
+    .lp-card {
+      position: relative;
+      background: linear-gradient(160deg, #0f1320, #0a0d16);
+      border: 1px solid rgba(109, 0, 255, 0.2);
+      border-radius: 18px;
+      padding: 22px;
+      overflow: hidden;
+      transition: all 0.35s ease;
+    }
+
+    .lp-card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(139, 44, 255, 0.6);
+      box-shadow:
+        0 20px 40px rgba(109, 0, 255, 0.25),
+        0 0 40px rgba(109, 0, 255, 0.15);
+    }
+
+    .lp-card-img {
+      height: 240px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle, rgba(80, 0, 255, 0.15), transparent 70%);
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+
+    .lp-card-img img {
+      max-width: 85%;
+      max-height: 85%;
+      object-fit: contain;
+      transition: transform 0.4s ease;
+    }
+
+    .lp-card:hover .lp-card-img img {
+      transform: scale(1.1);
+    }
+
+    .lp-card-badge {
+      position: absolute;
+      top: 18px;
+      left: 18px;
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #fff;
+      background: linear-gradient(135deg, #006eff, #9b00ff);
+      box-shadow: 0 4px 12px rgba(109, 0, 255, 0.4);
+      z-index: 2;
+    }
+
+    .lp-card h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #fff;
+      margin: 0 0 6px;
+    }
+
+    .lp-card-cat {
+      font-size: 13px;
+      color: #777;
+      margin: 0 0 12px;
+    }
+
+    .lp-card-rating {
+      font-size: 13px;
+      color: #ffae00;
+      margin-bottom: 14px;
+    }
+
+    .lp-card-rating span {
+      color: #777;
+    }
+
+    .lp-card-price {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .lp-card-price .new {
+      font-size: 22px;
+      font-weight: 800;
+      color: #d000ff;
+    }
+
+    .lp-card-price .old {
+      font-size: 14px;
+      color: #666;
+      text-decoration: line-through;
+    }
+
+    .lp-card-btns {
+      display: flex;
+      gap: 10px;
+    }
+
+    .lp-card-btns button {
+      flex: 1;
+      padding: 12px;
+      border: none;
+      border-radius: 9px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #fff;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .lp-add {
+      background: linear-gradient(110deg, #0077ff, #8b00ff);
+    }
+
+    .lp-add:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 18px rgba(109, 0, 255, 0.5);
+    }
+
+    .lp-buy {
+      background: transparent;
+      border: 2px solid rgba(139, 44, 255, 0.6) !important;
+    }
+
+    .lp-buy:hover {
+      background: rgba(139, 44, 255, 0.15);
+      transform: translateY(-3px);
+      box-shadow: 0 8px 18px rgba(139, 44, 255, 0.35);
+    }
+
+    /* ---------- BIG CTA BANNER ---------- */
+    .lp-cta-banner {
+      margin: 40px 5% 80px;
+      padding: 60px 5%;
+      border-radius: 24px;
+      background:
+        radial-gradient(circle at 20% 50%, rgba(109, 0, 255, 0.4), transparent 50%),
+        radial-gradient(circle at 80% 50%, rgba(0, 191, 255, 0.3), transparent 50%),
+        linear-gradient(135deg, #12081f, #0a0a14);
+      border: 1px solid rgba(139, 44, 255, 0.4);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 25px 60px rgba(109, 0, 255, 0.2);
+    }
+
+    .lp-cta-banner::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(45deg,
+          transparent,
+          transparent 20px,
+          rgba(139, 44, 255, 0.03) 20px,
+          rgba(139, 44, 255, 0.03) 40px);
+      pointer-events: none;
+    }
+
+    .lp-cta-banner h2 {
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+      font-weight: 900;
+      color: #fff;
+      margin-bottom: 16px;
+      position: relative;
+    }
+
+    .lp-cta-banner h2 span {
+      background: linear-gradient(120deg, #00BFFF, #D000FF);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .lp-cta-banner p {
+      color: #aaa;
+      font-size: 16px;
+      max-width: 600px;
+      margin: 0 auto 30px;
+      position: relative;
+    }
+
+    .lp-cta-banner .lp-cta-row {
+      justify-content: center;
+      position: relative;
+    }
+
+    /* ---------- COMPACT FOOTER ---------- */
+    .lp-footer {
+      background: #05060a;
+      border-top: 1px solid rgba(109, 0, 255, 0.25);
+      padding: 40px 5% 20px;
+    }
+
+    .lp-footer-inner {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .lp-footer-brand {
+      font-size: 22px;
+      font-weight: 900;
+      color: #fff;
+      letter-spacing: 1px;
+    }
+
+    .lp-footer-brand span {
+      color: #8b2cff;
+      text-shadow: 0 0 12px rgba(139, 44, 255, 0.7);
+    }
+
+    .lp-footer-links {
+      display: flex;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    .lp-footer-links a {
+      color: #aaa;
+      text-decoration: none;
+      font-size: 14px;
+      transition: all 0.3s ease;
+    }
+
+    .lp-footer-links a:hover {
+      color: #00BFFF;
+      text-shadow: 0 0 10px rgba(0, 191, 255, 0.6);
+    }
+
+    .lp-footer-social {
+      display: flex;
+      gap: 12px;
+    }
+
+    .lp-footer-social a {
+      width: 38px;
+      height: 38px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(139, 44, 255, 0.4);
+      border-radius: 50%;
+      color: #fff;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .lp-footer-social a:hover {
+      background: #8b2cff;
+      transform: translateY(-3px);
+      box-shadow: 0 0 15px rgba(139, 44, 255, 0.6);
+    }
+
+    .lp-copyright {
+      text-align: center;
+      color: #555;
+      font-size: 13px;
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      max-width: 1400px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* ============================================================
+       RESPONSIVE — Tablet
+       ============================================================ */
+    @media (max-width: 1024px) {
+      .lp-hero-inner {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+      }
+
+      .lp-hero-text {
+        order: 1;
+      }
+
+      .lp-hero-visual {
+        order: 2;
+      }
+
+      .lp-sub {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .lp-cta-row {
+        justify-content: center;
+      }
+
+      .lp-stats {
+        justify-content: center;
+      }
+
+      .lp-visual-card {
+        max-width: 380px;
+      }
+
+      .lp-product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .lp-trust-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* ============================================================
+       RESPONSIVE — Mobile
+       ============================================================ */
+    @media (max-width: 767px) {
+      body {
+        padding-top: 70px;
+      }
+
+      .lp-hero {
+        min-height: auto;
+        padding: 30px 20px 50px;
+      }
+
+      .lp-hero-inner {
+        gap: 30px;
+      }
+
+      .lp-badge {
+        font-size: 12px;
+        padding: 6px 14px;
+      }
+
+      .lp-cta-row {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .lp-btn-primary,
+      .lp-btn-ghost {
+        width: 100%;
+        justify-content: center;
+        padding: 14px 24px;
+        font-size: 15px;
+      }
+
+      .lp-stats {
+        gap: 20px;
+      }
+
+      .lp-stat-num {
+        font-size: 22px;
+      }
+
+      .lp-visual-card {
+        max-width: 300px;
+      }
+
+      .lp-float-tag {
+        font-size: 11px;
+        padding: 7px 12px;
+      }
+
+      .lp-float-tag.t1 {
+        left: 0;
+        top: 5%;
+      }
+
+      .lp-float-tag.t2 {
+        right: 0;
+        bottom: 10%;
+      }
+
+      .lp-trust {
+        padding: 30px 20px;
+      }
+
+      .lp-trust-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .lp-featured {
+        padding: 50px 20px;
+      }
+
+      .lp-product-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .lp-cta-banner {
+        margin: 20px 20px 50px;
+        padding: 40px 24px;
+      }
+
+      .lp-footer-inner {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .lp-footer-links {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ==========================================================
+       NAVBAR (same structure as main site — uses style.css)
+       ========================================================== -->
+  <header class="header">
+    <nav class="navbar">
+      <div class="logo-div">
+        <img class="logo-img" src="logo.png" alt="PixelGearX" />
+        <p class="brand-name">
+          <span>Pixel</span>
+          <span style="color: skyblue;">Gear</span>
+          <span style="color: red; font-size: 30px;">X</span>
+        </p>
+      </div>
+      <div>
+        <ul class="navbar-items">
+          <li><a href="home.html" class="active">Home</a></li>
+          <li><a href="pixelgearX.html">Shop</a></li>
+          <li class="dropdown">
+            <a href="#">Categories ▾</a>
+            <div class="dropdown-items">
+              <a href="index.html#products">Gaming Mouse</a>
+              <a href="index.html#products">Gaming Keyboard</a>
+              <a href="index.html#products">Gaming Headset</a>
+              <a href="index.html#products">Gaming Controller</a>
+              <a href="index.html#products">RGB Accessories</a>
+            </div>
+          </li>
+          <li><a href="pixelgearX.html">Deal 🔥</a></li>
+          <li><a href="index.html#New-Arrivals">New Arrivals</a></li>
+        </ul>
+      </div>
+      <div class="nav-right">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" placeholder="Search products">
+        </div>
+        <a href="index.html" class="nav-icon" style="text-decoration:none;">
+          <i class="fa-regular fa-heart"></i> Wishlist
+        </a>
+        <i class="fa-solid fa-cart-shopping nav-icon"></i>
+        <i class="fa-regular fa-user nav-icon"></i>
+        <div class="notification">
+          <i class="fa-regular fa-bell nav-icon"></i>
+          <span class="notification-badge">3</span>
+        </div>
+        <i class="fa-solid fa-list mobile-nav-btn nav-icon" id="mobileNavBtn"></i>
+        <i class="fa-solid fa-bars menu-btn nav-icon" id="menuBtn"></i>
+      </div>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <ul class="navbar-items">
+        <li><a href="index.html#Home">Home</a></li>
+        <li><a href="index.html#shop">Shop</a></li>
+        <li class="dropdown">
+          <a href="#">Categories ▾</a>
+          <div class="dropdown-items">
+            <a href="index.html#products">Gaming Mouse</a>
+            <a href="index.html#products">Gaming Keyboard</a>
+            <a href="index.html#products">Gaming Headset</a>
+            <a href="index.html#products">Gaming Controller</a>
+            <a href="index.html#products">RGB Accessories</a>
+          </div>
+        </li>
+        <li><a href="index.html#Deal">Deal 🔥</a></li>
+        <li><a href="index.html#New-Arrivals">New Arrivals</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ==========================================================
+       HERO SECTION
+       ========================================================== -->
+  <section class="lp-hero">
+    <div class="lp-hero-inner">
+
+      <!-- LEFT: Text -->
+      <div class="lp-hero-text">
+        <span class="lp-badge">
+          <i class="fa-solid fa-bolt"></i>
+          New Drop · 2026 Collection
+        </span>
+
+        <h1 class="lp-headline">
+          Level Up<br>
+          Your <span class="lp-grad">Setup</span><br>
+          With <span class="lp-red">PixelGearX</span>
+        </h1>
+
+        <p class="lp-sub">
+          Premium gaming gear engineered for <strong>speed, precision &amp; comfort</strong>.
+          From mechanical keyboards to RGB accessories — gear up and game on.
+        </p>
+
+        <div class="lp-cta-row">
+          <a href="index.html#shop" class="lp-btn-primary">
+            Shop Now
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="index.html#Deal" class="lp-btn-ghost">
+            <i class="fa-solid fa-fire"></i>
+            View Deals
+          </a>
+        </div>
+
+        <div class="lp-stats">
+          <div>
+            <div class="lp-stat-num">50K+</div>
+            <div class="lp-stat-lbl">Happy Gamers</div>
+          </div>
+          <div>
+            <div class="lp-stat-num">4.9★</div>
+            <div class="lp-stat-lbl">Avg Rating</div>
+          </div>
+          <div>
+            <div class="lp-stat-num">24/7</div>
+            <div class="lp-stat-lbl">Support</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Visual -->
+      <div class="lp-hero-visual">
+        <div class="lp-visual-card">
+          <img src="image/gaming-pc.jpg" alt="Gaming Setup">
+        </div>
+
+        <div class="lp-float-tag t1">
+          <i class="fa-solid fa-shield-halved" style="color:#00BFFF; margin-right:6px;"></i>
+          <span>1 Year</span> Warranty
+        </div>
+
+        <div class="lp-float-tag t2">
+          <i class="fa-solid fa-truck-fast" style="color:#ff277f; margin-right:6px;"></i>
+          Free <span>Shipping</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       TRUST STRIP
+       ========================================================== -->
+  <section class="lp-trust">
+    <div class="lp-trust-grid">
+      <div class="lp-trust-item">
+        <i class="fa-solid fa-truck-fast"></i>
+        <div>
+          <h4>Free Shipping</h4>
+          <p>On orders above ₹999</p>
+        </div>
+      </div>
+      <div class="lp-trust-item">
+        <i class="fa-solid fa-wallet"></i>
+        <div>
+          <h4>Secure Payment</h4>
+          <p>100% encrypted checkout</p>
+        </div>
+      </div>
+      <div class="lp-trust-item">
+        <i class="fa-solid fa-shield-halved"></i>
+        <div>
+          <h4>1 Year Warranty</h4>
+          <p>On all products</p>
+        </div>
+      </div>
+      <div class="lp-trust-item">
+        <i class="fa-solid fa-headset"></i>
+        <div>
+          <h4>24/7 Support</h4>
+          <p>We're here for you</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       FEATURED PRODUCTS
+       ========================================================== -->
+  <section class="lp-featured">
+    <div class="lp-section-head">
+      <span class="lp-section-tag">⭐ Featured</span>
+      <h2 class="lp-section-title">
+        Hot Picks This Week <i class="fa-solid fa-arrow-right"></i>
+      </h2>
+      <p class="lp-section-sub">
+        Handpicked gear that gamers are loving right now.
+      </p>
+    </div>
+
+    <div class="lp-product-grid">
+
+      <!-- Product 1 -->
+      <div class="lp-card">
+        <span class="lp-card-badge">-15%</span>
+        <div class="lp-card-img">
+          <img src="image/keyboard.png" alt="Mechanical Keyboard">
+        </div>
+        <h3>PixelGearX Strike K1</h3>
+        <p class="lp-card-cat">Mechanical Keyboard</p>
+        <div class="lp-card-rating">★★★★★ <span>(98)</span></div>
+        <div class="lp-card-price">
+          <span class="new">₹3,499</span>
+          <span class="old">₹4,099</span>
+        </div>
+        <div class="lp-card-btns">
+          <button class="lp-add" onclick="lpAddToCart(this)">Add to Cart 🛒</button>
+          <button class="lp-buy">Buy Now</button>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="lp-card">
+        <span class="lp-card-badge">-18%</span>
+        <div class="lp-card-img">
+          <img src="image/headset.png" alt="Gaming Headset">
+        </div>
+        <h3>PixelGearX X-Sound H7</h3>
+        <p class="lp-card-cat">Gaming Headset</p>
+        <div class="lp-card-rating">★★★★★ <span>(110)</span></div>
+        <div class="lp-card-price">
+          <span class="new">₹2,999</span>
+          <span class="old">₹3,699</span>
+        </div>
+        <div class="lp-card-btns">
+          <button class="lp-add" onclick="lpAddToCart(this)">Add to Cart 🛒</button>
+          <button class="lp-buy">Buy Now</button>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="lp-card">
+        <span class="lp-card-badge">-30%</span>
+        <div class="lp-card-img">
+          <img src="image/mouse1.png" alt="Gaming Mouse">
+        </div>
+        <h3>PixelGearX RGB Glide</h3>
+        <p class="lp-card-cat">RGB Gaming Mouse</p>
+        <div class="lp-card-rating">★★★★★ <span>(58)</span></div>
+        <div class="lp-card-price">
+          <span class="new">₹599</span>
+          <span class="old">₹799</span>
+        </div>
+        <div class="lp-card-btns">
+          <button class="lp-add" onclick="lpAddToCart(this)">Add to Cart 🛒</button>
+          <button class="lp-buy">Buy Now</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       BIG CTA BANNER
+       ========================================================== -->
+  <section class="lp-cta-banner">
+    <h2>Ready to <span>Level Up</span>?</h2>
+    <p>
+      Join thousands of gamers who trust PixelGearX for their setup.
+      Explore the full collection and grab up to <strong>50% off</strong> this week.
+    </p>
+    <div class="lp-cta-row">
+      <a href="index.html#shop" class="lp-btn-primary">
+        Explore Full Store
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+      <a href="index.html#Deal" class="lp-btn-ghost">
+        <i class="fa-solid fa-tag"></i>
+        Grab Deal
+      </a>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       COMPACT FOOTER
+       ========================================================== -->
+  <footer class="lp-footer">
+    <div class="lp-footer-inner">
+      <div class="lp-footer-brand">PixelGear<span>X</span></div>
+      <div class="lp-footer-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#shop">Shop</a>
+        <a href="index.html#Deal">Deals</a>
+        <a href="index.html#products">Categories</a>
+        <a href="index.html#New-Arrivals">New Arrivals</a>
+      </div>
+      <div class="lp-footer-social">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+      </div>
+    </div>
+    <p class="lp-copyright">© 2026 PixelGearX — All Rights Reserved</p>
+  </footer>
+
+  <!-- ==========================================================
+       SCRIPTS
+       ========================================================== -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <script src="https://code.jquery.com/jquery-4.0.0.min.js"
+    integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao="
+    crossorigin="anonymous"></script>
+
+  <!-- Reuse the same script.js from the main site -->
+  <script src="script.js" defer></script>
+
+  <!-- Small landing-only helper -->
+  <script>
+    /* Landing-page-only: "Add to Cart" feedback.
+       Reuses cart counter logic from script.js by simulating the same
+       localStorage key used there, then updating badges if present. */
+    function lpAddToCart(btn) {
+      const original = btn.textContent;
+      btn.textContent = "✓ Added";
+      btn.disabled = true;
+
+      /* Bump persisted cart count (same key as script.js) */
+      try {
+        const cur = JSON.parse(localStorage.getItem('pgx_cartCount') || '0');
+        localStorage.setItem('pgx_cartCount', JSON.stringify(cur + 1));
+      } catch (e) { /* silent */ }
+
+      /* If script.js has already loaded, refresh its badges */
+      if (typeof updateCartBadge === "function") {
+        /* script.js stores state in closure; re-trigger via a synthetic click
+           is unsafe. Instead, just nudge the DOM badge directly. */
+        const cartIcon = document.querySelector(".fa-cart-shopping.nav-icon");
+        if (cartIcon) {
+          let badge = cartIcon.querySelector(".cart-count-badge");
+          if (!badge) {
+            badge = document.createElement("span");
+            badge.className = "cart-count-badge";
+            Object.assign(badge.style, {
+              position: "absolute",
+              top: "-8px",
+              right: "-10px",
+              minWidth: "17px",
+              height: "17px",
+              padding: "0 3px",
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              background: "#ff277f",
+              color: "#fff",
+              fontSize: "11px",
+              fontWeight: "700",
+              borderRadius: "50%",
+              pointerEvents: "none",
+              boxShadow: "0 0 8px #ff277f"
+            });
+            cartIcon.style.position = "relative";
+            cartIcon.appendChild(badge);
+          }
+          const cur = JSON.parse(localStorage.getItem('pgx_cartCount') || '0');
+          badge.textContent = cur;
+          badge.style.display = cur > 0 ? "flex" : "none";
+        }
+      }
+
+      setTimeout(function () {
+        btn.textContent = original;
+        btn.disabled = false;
+      }, 900);
+    }
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,1491 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PixelGearX</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <!-- Project CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!--navbar-->
+  <header class="header">
+    <nav class="navbar">
+      <div class="logo-div">
+        <img class="logo-img" src="logo.png" alt="" />
+        <p class="brand-name"><span>Pixel</span><span style="color: skyblue;">Gear</span><span style="color: red; font-size: 30px;">X</span></p>
+      </div>
+      <div>
+        <ul class="navbar-items">
+          <li> <a href="home.html"> Home</a></li>
+          <li> <a href="#shop">Shop</a></li>
+          <!-- CATEGORIES -->
+
+          <li class="dropdown" id="categoryDropdown">
+
+            <a href="#" id="categoryBtn">
+
+              Categories ▾
+
+            </a>
+            <div class="dropdown-items">
+              <a href="#products">
+                Gaming Mouse
+              </a>
+
+              <a href="#products">
+                Gaming Keyboard
+              </a>
+
+              <a href="#products">
+                Gaming Headset
+              </a>
+
+              <a href="#products">
+                Gaming Controller
+              </a>
+
+              <a href="#products">
+                RGB Accessories
+              </a>
+
+            </div>
+          </li>
+          <li><a href="#Deal">Deal 🔥</a></li>
+          <li><a href="#New-Arrivals">New Arrivals</a></li>
+
+        </ul>
+      </div>
+
+      <!-- =========================
+         RIGHT SIDE
+    ========================= -->
+
+      <div class="nav-right">
+
+
+        <!-- SEARCH -->
+
+        <div class="search-box">
+
+          <i class="fa-solid fa-magnifying-glass"></i>
+
+          <input type="text" placeholder="Search products">
+
+        </div>
+
+
+        <!-- WISHLIST -->
+
+        <a href="#" class="nav-icon" style="text-decoration:none;">
+          <i class="fa-regular fa-heart"></i> Wishlist
+        </a>
+
+        <!-- CART -->
+
+        <i class="fa-solid fa-cart-shopping nav-icon"></i>
+
+
+        <!-- ACCOUNT -->
+
+        <i class="fa-regular fa-user nav-icon"></i>
+
+        <div class="notification">
+          <i class="fa-regular fa-bell nav-icon"></i>
+          <span class="notification-badge">3</span>
+        </div>
+        <!-- MOBILE NAV DROPDOWN BUTTON -->
+
+        <i class="fa-solid fa-list mobile-nav-btn nav-icon" id="mobileNavBtn">
+        </i>
+
+
+        <!-- SIDEBAR BUTTON -->
+
+        <i class="fa-solid fa-bars menu-btn nav-icon" id="menuBtn">
+        </i>
+
+
+      </div>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+
+      <ul class="navbar-items">
+
+        <li>
+          <a href="#Home">Home</a>
+        </li>
+
+        <li>
+          <a href="#shop">Shop</a>
+        </li>
+
+        <li class="dropdown">
+          <a href="#">
+            Categories ▾
+          </a>
+
+          <div class="dropdown-items">
+            <a href="#products">Gaming Mouse</a>
+            <a href="#products">Gaming Keyboard</a>
+            <a href="#products">Gaming Headset</a>
+            <a href="#products">Gaming Controller</a>
+            <a href="#products">RGB Accessories</a>
+          </div>
+        </li>
+
+        <li>
+          <a href="#Deal">Deal 🔥</a>
+        </li>
+
+        <li>
+          <a href="#New-Arrivals">New Arrivals</a>
+        </li>
+
+      </ul>
+
+    </div>
+  </header>
+  <aside class="sidebar" id="sidebar">
+
+
+    <!-- SIDEBAR TITLE -->
+
+    <div class="sidebar-title">
+      <i class="fa-solid fa-gamepad" id="logo"></i>
+
+      <i class="fa-solid fa-bars"></i>
+
+      PIXELGEARX MENU
+
+    </div>
+    <hr style="
+height:2px;
+border:none;
+background:linear-gradient(to right,#00BFFF,#8A2BE2,#00BFFF);
+box-shadow:0 0 10px #00BFFF;
+margin:20px 0;
+">
+    <!-- SHOP -->
+
+    <div class="sidebar-section">
+
+      <h3>
+        Shop
+      </h3>
+      <hr style="
+height:2px;
+border:none;
+background:linear-gradient(to right,#00BFFF,#8A2BE2,#00BFFF);
+box-shadow:0 0 10px #00BFFF;
+margin:20px 0;
+">
+
+      <a href="#" class="active">
+        <i class="fa-solid fa-house"></i>
+        Home
+      </a>
+
+
+      <a href="#">
+        <i class="fa-solid fa-store"></i>
+        All Products
+      </a>
+
+
+      <a href="#">
+        <i class="fa-solid fa-fire"></i>
+        Best Sellers
+      </a>
+
+
+      <a href="#">
+        <i class="fa-solid fa-star"></i>
+        New Arrivals
+      </a>
+
+
+      <a href="#">
+        <i class="fa-solid fa-tag"></i>
+        Offers
+      </a>
+
+    </div>
+
+
+    <!-- CATEGORIES -->
+
+    <div class="sidebar-section">
+
+      <h3>
+        Categories
+      </h3>
+      <hr style="
+height:2px;
+border:none;
+background:linear-gradient(to right,#00BFFF,#8A2BE2,#00BFFF);
+box-shadow:0 0 10px #00BFFF;
+margin:20px 0;
+">
+
+
+      <a href="#">
+        <i class="fa-solid fa-computer-mouse"></i>
+        Gaming Mouse
+      </a>
+
+
+      <a href="#">
+        <i class="fa-solid fa-keyboard"></i>
+        Gaming Keyboard
+      </a>
+
+
+      <a href="#">
+        <i class="fa-solid fa-headphones"></i>
+        Gaming Headsets
+      </a>
+
+
+      <a href="#" style="font-size: 23px;">
+        <i class="fa-solid fa-gamepad"></i>
+        Gaming Controllers
+      </a>
+
+
+      <a href="#">
+        <i class="fa-solid fa-microphone"></i>
+        Microphones
+      </a>
+
+
+      <a href="#">
+        <i class="fa-solid fa-chair"></i>
+        Gaming Chairs
+      </a>
+
+
+      <a href="#">
+        <i class="fa-solid fa-lightbulb"></i>
+        RGB Accessories
+      </a>
+
+    </div>
+
+
+    <!-- PC COMPONENTS -->
+
+    <div class="sidebar-section">
+
+      <h3>
+        PC Components
+      </h3>
+      <hr style="
+height:2px;
+border:none;
+background:linear-gradient(to right,#00BFFF,#8A2BE2,#00BFFF);
+box-shadow:0 0 10px #00BFFF;
+margin:20px 0;
+">
+
+      <a href="#">
+        <i class="fa-solid fa-microchip"></i>
+        Graphics Cards
+      </a>
+
+
+      <a href="#">
+        <i class="fa-solid fa-memory"></i>
+        RAM
+      </a>
+
+
+      <a href="#">
+        <i class="fa-solid fa-hard-drive"></i>
+        SSD
+      </a>
+
+
+      <a href="#">
+        <i class="fa-solid fa-server"></i>
+        PC Cases
+      </a>
+
+
+      <a href="#">
+        <i class="fa-solid fa-bolt"></i>
+        Power Supply
+      </a>
+
+    </div>
+
+
+    <!-- BRANDS -->
+
+    <div class="sidebar-section">
+
+      <h3>
+        Brands
+      </h3>
+      <hr style="
+height:2px;
+border:none;
+background:linear-gradient(to right,#00BFFF,#8A2BE2,#00BFFF);
+box-shadow:0 0 10px #00BFFF;
+margin:20px 0;
+">
+
+      <a href="#">
+        Logitech
+      </a>
+
+
+      <a href="#">
+        Razer
+      </a>
+
+
+      <a href="#">
+        Corsair
+      </a>
+
+
+      <a href="#">
+        ASUS
+      </a>
+
+
+      <a href="#">
+        MSI
+      </a>
+
+
+      <a href="#">
+        Redragon
+      </a>
+
+    </div>
+
+
+    <!-- ACCOUNT -->
+
+    <div class="sidebar-section">
+
+      <h3>
+        Account
+      </h3>
+      <hr style="
+height:2px;
+border:none;
+background:linear-gradient(to right,#00BFFF,#8A2BE2,#00BFFF);
+box-shadow:0 0 10px #00BFFF;
+margin:20px 0;
+">
+
+      <a href="#">
+        <i class="fa-regular fa-heart"></i>
+        Wishlist
+      </a>
+
+
+      <a href="#">
+        <i class="fa-solid fa-cart-shopping"></i>
+        Cart
+      </a>
+
+
+      <a href="#">
+        <i class="fa-regular fa-user"></i>
+        My Account
+      </a>
+      <a href="#login">
+        <i class="fa-solid fa-right-to-bracket"></i>
+        Login</a>
+      <a href="#Logout">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        Logout</a>
+    </div>
+
+
+    <!-- SUPPORT -->
+
+    <div class="sidebar-section">
+
+      <h3>
+        Support
+      </h3>
+      <hr style="
+height:2px;
+border:none;
+background:linear-gradient(to right,#00BFFF,#8A2BE2,#00BFFF);
+box-shadow:0 0 10px #00BFFF;
+margin:20px 0;
+">
+
+      <a href="#">
+        <i class="fa-solid fa-headset"></i>
+        Customer Support
+      </a>
+
+
+      <a href="#">
+        <i class="fa-solid fa-phone"></i>
+        Contact Us
+      </a>
+
+    </div>
+
+
+  </aside>
+
+  <main>
+
+    <section class="hero-slide">
+      <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active" data-bs-interval="3000">
+            <img src="https://images.unsplash.com/photo-1580234811497-9df7fd2f357e?auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="gaming">
+          </div>
+          <div class="carousel-item" data-bs-interval="3000">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="...">
+          </div>
+          <div class="carousel-item" data-bs-interval="3000">
+            <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="...">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+      <div class="main">
+
+        <div class="dilog">
+          <p class="dilog-txt">GEAR UP
+            GAME ON.</p>
+        </div>
+        <div class="heading">
+          <h2 class="head1">LEVEL UP</h2>
+          <h2 class="head2">YOUR SETUP</h2>
+        </div>
+        <div>
+          <p class="para">Discover high-performance gaming gear<br> designed for speed, comfort & control!.</p>
+        </div>
+        <div class="mainbtn">
+          <button class="btn" type="explore">Shop Now <i class="fa fa-arrow-right"></i></button>
+          <button class="explore">Explore Deals</button>
+        </div>
+
+      </div>
+      <div class="marquee-offer">
+        <div class="marquee-content">
+          <span>🚚 FREE SHIPPING ON ORDERS ABOVE ₹999</span>
+          <span>⚡ UP TO 50% OFF ON GAMING ACCESSORIES</span>
+          <span>🔥 LIMITED TIME GAMING DEALS</span>
+          <span>🎮 LEVEL UP YOUR SETUP WITH PIXELGEARX</span>
+        </div>
+      </div>
+    </section>
+    <hr style="
+height:
+5px;
+border:none;
+background:linear-gradient(to right,#00BFFF,#8A2BE2,#00BFFF);
+box-shadow:0 0 10px #00BFFF;
+margin:20px 0;
+">
+    <section class="benefits">
+      <div class="rule">
+        <div class="rule1">
+          <i class="fa-solid fa-truck-fast"></i>
+          <div class="rule1-para">
+
+            <h4>Free Shipping</h4>
+            <p>On orders above ₹999 </p>
+          </div>
+
+        </div>
+
+        <div class="rule1">
+          <i class="fa-solid fa-wallet"></i>
+          <div class="rule1-para">
+
+            <h4>Secure Payment</h4>
+            <p>100% Secure Checkout</p>
+
+          </div>
+
+        </div>
+        <div class="rule1">
+          <i class="fa-solid fa-shield-halved"></i>
+
+          <div class="rule1-para">
+
+            <h4>1 Year warranty</h4>
+            <p>On all products </p>
+          </div>
+
+        </div>
+        <div class="rule1">
+          <i class="fa-solid fa-headset"></i>
+
+          <div class="rule1-para">
+            <h4>24/7 Support</h4>
+            <p>We're here for you</p>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+    <section class="best">
+      <div class="top-heading">
+        <div>
+
+          <h6 class="shop">Shop by category</h6>
+          <h2 class="top">Explore Top Categories <i class="fa fa-arrow-right"></i></h2>
+        </div>
+        <button class="viewallbtn3" id="viewallbtn">View all Categories</button>
+      </div>
+      <div class="category-wrapers">
+        <div class="category-grid" id="categorygrid">
+          <!--1-->
+          <div class="grid-card">
+            <img src="image/peripherals.jpg" alt="peripherals" />
+            <h3>Gaming peripherals</h3>
+          </div>
+          <!--2-->
+          <div class="grid-card">
+            <img src="image/gaming components.jpg" alt="" />
+            <h3>PC Components</h3>
+          </div>
+          <!--3-->
+          <div class="grid-card">
+            <img src="image/gaming-pc.jpg" alt="" />
+            <h3>Gaming PC</h3>
+          </div>
+          <!--4-->
+          <div class="grid-card">
+            <img src="image/console.jpg" alt="console gaming" />
+            <h3>Console gaming</h3>
+          </div>
+          <!--5-->
+          <div class="grid-card">
+            <img src="image/streaming.jpg" alt="stream" />
+            <h3>Streaming Gears</h3>
+          </div>
+          <!--6-->
+          <div class="grid-card">
+            <img src="image/chair.jpg" alt="" />
+            <h3>Chairs & Desks</h3>
+          </div>
+          <!--7-->
+          <div class="grid-card">
+            <img src="image/merchandise.jpg" alt="merchandise" />
+            <h3>Merchandise</h3>
+          </div>
+          <!--8-->
+          <div class="grid-card">
+            <img src="image/headphones.jpg" alt="headphone" />
+            <h3>Gaming Headphones</h3>
+          </div>
+          <!--9-->
+          <div class="grid-card">
+            <img src="image/mouse.jpg" alt="mouse" />
+            <h3>Gaming Mouse</h3>
+
+          </div>
+          <!--10-->
+          <div class="grid-card">
+            <img src="image/gadgets.jpg" alt="" />
+            <h3>Smart Gadgets</h3>
+            <!--11-->
+
+          </div>
+          <div class="grid-card">
+            <img src="image/motherboard.png" alt="mouse" />
+            <h3>Motherboards</h3>
+
+          </div>
+          <!--12-->
+          <div class="grid-card">
+            <img src="image/graphic card.png" alt="" />
+            <h3>Graphic cards</h3>
+
+          </div>
+        </div>
+      </div>
+
+    </section>
+    <!--top product-->
+    <section class="top-products">
+
+      <div class="section-heading">
+        <div>
+          <span>PixelGearX Store</span>
+          <h2>Top Products of PixelGearX <i class="fa fa-arrow-right"></i></h2>
+        </div>
+        <a href="#">View All →</a>
+      </div>
+      <div class="product-container">
+        <!--card 1-->
+        <div class="product-card">
+          <div class="discount">
+            -15%
+          </div>
+          <div class="product-img">
+            <img src="image/keyboard.png" alt="">
+          </div>
+
+          <h3>PixelGearX Strike K1</h3>
+          <p class="category">Mechanical Keyboard</p>
+          <div class="rating">
+            ★★★★★ <span>(98)</span>
+
+          </div>
+          <div class="price">
+            ₹3,499
+            <del>₹4,099</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button>Buy Now 🛍️</button>
+        </div>
+        <div class="product-card">
+          <div class="discount">
+            -18%
+          </div>
+          <div class="product-img">
+            <img src="image/headset.png" alt="headset">
+          </div>
+
+          <h3>PixelGearX X-Sound H7</h3>
+          <p class="category">Gaming Headset</p>
+          <div class="rating">
+            ★★★★★ <span>(110)</span>
+
+          </div>
+          <div class="price">
+            ₹2,999
+            <del>₹3,699</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button>Buy Now 🛍️</button>
+        </div>
+        <div class="product-card">
+          <div class="discount">
+            -10%
+          </div>
+          <div class="product-img">
+            <img src="image/gaming controller.png" alt="">
+          </div>
+
+          <h3>PixelGearX Titan C2</h3>
+          <p class="category">Gaming Controller</p>
+          <div class="rating">
+            ★★★★☆ <span>(125)</span>
+
+          </div>
+          <div class="price">
+            ₹3,499
+            <del>₹3,899</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button>Buy Now 🛍️</button>
+        </div>
+        <div class="product-card">
+          <div class="discount">
+            -22%
+          </div>
+          <div class="product-img">
+            <img src="image/mousepad.jpg" alt="">
+          </div>
+
+          <h3>PixelGearX RGB Glide XL</h3>
+          <p class="category">RGB Gaming Mousepad</p>
+          <div class="rating">
+            ★★★★★ <span>(58)</span>
+
+          </div>
+          <div class="price">
+            ₹375
+            <del>₹499</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button>Buy Now 🛍️</button>
+        </div>
+        <div class="product-card">
+          <div class="discount">
+            -30%
+          </div>
+          <div class="product-img">
+            <img src="image/mouse1.png" alt="">
+          </div>
+
+          <h3>PixelGearX RGB Glide XL</h3>
+          <p class="category">RGB Gaming Mouse</p>
+          <div class="rating">
+            ★★★★★ <span>(58)</span>
+
+          </div>
+          <div class="price">
+            ₹599
+            <del>₹799</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+      </div>
+    </section>
+
+    <!--best-seller-->
+    <section class="best-sellers">
+      <div class="best-heading">
+        <h2>Best Sellers <i class="fa fa-arrow-right"></i></h2>
+        <button class="best-btn">View all <i class="fa fa-arrow-right"></i></button>
+      </div>
+      <div class="best-slider">
+        <div class="best-card">
+          <div class="best-discount">
+            -25%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+          <div class="card-img">
+            <img src="image/sumsung m7.png" alt="mouse">
+          </div>
+          <h3>Samsung Smart Monitor M7</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹13,500</h3>
+            <del>₹17,999</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+        <div class="best-card">
+          <div class="best-discount">
+            -20%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+          <div class="card-img">
+            <img src="image/NVIDIA RTX 4060.png" alt="mouse">
+          </div>
+          <h3>NVIDIA RTX 4060</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹32,999</h3>
+            <del>₹39,999</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+        <div class="best-card">
+          <div class="best-discount">
+            -18%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+          <div class="card-img">
+            <img src="image/Sony.png" alt="mouse">
+          </div>
+          <h3>Sony PlayStation 5 Slim Digital</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹45,799</h3>
+            <del>₹55,999</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+        <div class="best-card">
+          <div class="best-discount">
+            -30%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+          <div class="card-img">
+            <img src="image/Corsair 3000D Airflow.png" alt="mouse">
+          </div>
+          <h3>Corsair 3000D Airflow</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹5,999</h3>
+            <del>₹8,999</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+        <div class="best-card">
+          <div class="best-discount">
+            -20%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+          <div class="card-img">
+            <img src="image/HP GK320.png" alt="mouse">
+          </div>
+          <h3>HP GK320</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹4,799</h3>
+            <del>₹2,599</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+        <div class="best-card">
+          <div class="best-discount">
+            -25%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+          <div class="card-img">
+            <img src="image/Zebronics Zeb-Juke Bar 3900.png" alt="mouse">
+          </div>
+          <h3>Zebronics Zeb-Juke Bar 3900</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹3,099</h3>
+            <del>₹4,999</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+
+      </div>
+
+    </section>
+    <hr style="
+height:
+5px;
+border:none;
+background:linear-gradient(to right,#00BFFF,#8A2BE2,#00BFFF);
+margin:30px 0;
+">
+    <hr style="
+height:
+4px;
+border:none;
+background:linear-gradient(to right,#d000ff,#6d00fF,#8A2BE2,#00BFFF,#ff277f);
+margin:30px 0;
+box-shadow:0 0 10px #00BFFF;
+
+">
+    <hr style="
+height:
+6px;
+border:none;
+background:linear-gradient(to right,#00BFFF,#8A2BE2,#00BFFF);
+margin:30px 0;
+">
+
+    <h1 class="zone">Offer Zone</h1>
+    <p class="zone-para">Special Offer For You Shop Now 🛍️🛒 </p>
+    <section class="special-deal">
+
+      <div class="deal-content">
+        <span>LIMITED TIME OFFER</span>
+        <h2>LEVEL UP YOUR GAME</h2>
+        <h3>UP TO <span>50% OFF</span></h3>
+        <p>Grab premium gaming accessories at
+          unbeatable prices. Don't miss out!</p>
+        <div class="deal-button">
+          <button class="deal-btn">
+            Shop Deals
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+          <button class="deal-outline">View all</button>
+        </div>
+      </div>
+
+    </section>
+    <hr style="
+height:
+8px;
+border:none;
+background:linear-gradient(to right,#d000ff,#6d00fF,#8A2BE2,#00BFFF,#ff277f);
+box-shadow:0 0 10px #00BFFF;
+margin:30px 0;
+">
+
+    <section class="top-picks">
+      <div class="picks-heading">
+        <h2>Top Picks for you <i class="fa fa-arrow-right"></i></h2>
+        <button class="best-btn">View all <i class="fa fa-arrow-right"></i></button>
+      </div>
+      <div class="picks-slider">
+        <div class="picks-card">
+          <div class="picks-discount">
+            -20%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+          <div class="picks-img">
+            <img src="image/bgmouse.png" alt="mouse">
+          </div>
+          <h3>Mouse DeathAdder R2</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹4,799</h3>
+            <del>₹5,999</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+
+        <div class="picks-card">
+          <div class="picks-discount">
+            -20%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+          <div class="picks-img">
+            <img src="image/ps5.png" alt="mouse">
+          </div>
+          <h3>PS 5</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹4,799</h3>
+            <del>₹5,999</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+
+        <div class="picks-card">
+          <div class="picks-discount">
+            -20%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+          <div class="picks-img">
+            <img src="image/headphonebg.png" alt="mouse">
+          </div>
+          <h3>Razer DeathAdder V3</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹4,799</h3>
+            <del>₹5,999</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+
+        <div class="picks-card">
+          <div class="picks-discount">
+            -20%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+          <div class="picks-img">
+            <img src="image/mouse.jpg" alt="mouse">
+          </div>
+          <h3>Razer DeathAdder V3</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹4,799</h3>
+            <del>₹5,999</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+
+        <div class="picks-card">
+          <div class="picks-discount">
+            -20%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+          <div class="picks-img">
+            <img src="image/mouse.jpg" alt="mouse">
+          </div>
+          <h3>Razer DeathAdder V3</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹4,799</h3>
+            <del>₹5,999</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+
+        <div class="picks-card">
+          <div class="picks-discount">
+            -20%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+
+          <div class="picks-img">
+            <img src="image/mouse.jpg" alt="mouse">
+          </div>
+          <h3>Razer DeathAdder V3</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹4,799</h3>
+            <del>₹5,999</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+
+        <div class="picks-card">
+          <div class="picks-discount">
+            -20%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+
+          <div class="picks-img">
+            <img src="image/mousepad.jpg" alt="mouse">
+          </div>
+          <h3>Razer DeathAdder V3</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹4,799</h3>
+            <del>₹5,999</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+
+        <div class="picks-card">
+          <div class="picks-discount">
+            -20%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+          <div class="picks-img">
+            <img src="image/mouse.jpg" alt="mouse">
+          </div>
+          <h3>Razer DeathAdder V3</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹4,799</h3>
+            <del>₹5,999</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+
+        <div class="picks-card">
+          <div class="picks-discount">
+            -20%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+          <div class="picks-img">
+            <img src="image/mouse.jpg" alt="mouse">
+          </div>
+          <h3>Razer DeathAdder V3</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹4,799</h3>
+            <del>₹5,999</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+
+      </div>
+      <div class="wishlist-popup" id="wishlistpopup">
+        <div class="popup-box">
+          <button class="wishlist-close" onclick="closewishlist()">&times;</button>
+          <div class="wishlist-icon">
+            <i class="fa fa-heart"></i>
+          </div>
+          <h2>Added to Wishlist ❤️</h2>
+          <p>This product has been added to your wishlist.</p>
+          <button class="view-wishlist">View Wishlist ❤️</button>
+        </div>
+      </div>
+    </section>
+    <section class="trust-section">
+      <div class="trust">
+        <div class="trust-para">
+          <span>Why Shop With Us?</span>
+          <h2>Built for gamers,<br>Backed by trust.</h2>
+          <p>PixelGearX is your ultimate destination <br>for high-performance gaming gears.</p>
+          <button>Know More</button>
+        </div>
+        <div class="quality">
+          <div class="btaches">
+            <div class="trust-icon">
+              <i class="fa-solid fa-crown"></i>
+            </div>
+            <h3>Premium Quality</h3>
+            <p>Handpicked product only for gamers</p>
+          </div>
+          <div class="btaches">
+            <div class="trust-icon">
+              <i class="fa-solid fa-tag"></i>
+            </div>
+            <h3>Best Prices</h3>
+            <p>Competitive prices you can trust</p>
+          </div>
+          <div class="btaches">
+            <div class="trust-icon">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h3>Gamer Trusted</h3>
+            <p>Loved by thousands of gamers</p>
+          </div>
+          <div class="btaches">
+            <div class="trust-icon">
+              <i class="fa-solid fa-rotate-left"></i>
+            </div>
+            <h3>Easy Returns</h3>
+            <p class="para8">Hassle-free returns within 7 days</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <hr style="
+height:
+8px;
+border:none;
+background:linear-gradient(to right,#d000ff,#6d00fF,#8A2BE2,#00BFFF,#ff277f);
+box-shadow:0 0 10px #00BFFF;
+margin:30px 0;
+">
+    <section class="New-arrivals">
+      <span style="font-size: 30px; margin-left: 20px; color:#6d00ff;">New Arrivals</span>
+
+      <div class="arrivals-heading">
+        <h2>Check Out What's New <i class="fa fa-arrow-right"></i></h2>
+        <button class="arrivals-btn">View all <i class="fa fa-arrow-right"></i></button>
+      </div>
+      <div class="arrivals-slider">
+        <div class="arrivals-card">
+          <div class="arrivals-discount">
+            -20%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+          <div class="arrivals-img">
+            <img src="image/bgmouse.png" alt="mouse">
+          </div>
+          <h3>Mouse DeathAdder R2</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹4,799</h3>
+            <del>₹5,999</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+
+        <div class="arrivals-card">
+          <div class="arrivals-discount">
+            -20%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+          <div class="arrivals-img">
+            <img src="image/ps5.png" alt="mouse">
+          </div>
+          <h3>PS 5</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹4,799</h3>
+            <del>₹5,999</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+
+        <div class="arrivals-card">
+          <div class="arrivals-discount">
+            -25%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+          <div class="arrivals-img">
+            <img src="image/headphonebg.png" alt="mouse">
+          </div>
+          <h3>Razer DeathAdder V3</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹4,799</h3>
+            <del>₹5,999</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+
+        <div class="arrivals-card">
+          <div class="arrivals-discount">
+            -20%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+          <div class="arrivals-img">
+            <img src="image/mouse.jpg" alt="mouse">
+          </div>
+          <h3>Razer DeathAdder V3</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹4,799</h3>
+            <del>₹5,999</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+
+        <div class="arrivals-card">
+          <div class="arrivals-discount">
+            -26%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+          <div class="arrivals-img">
+            <img src="image/mouse.jpg" alt="mouse">
+          </div>
+          <h3>Razer DeathAdder V3</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹4,799</h3>
+            <del>₹5,999</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+
+        <div class="arrivals-card">
+          <div class="arrivals-discount">
+            -20%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+
+          <div class="arrivals-img">
+            <img src="image/mouse.jpg" alt="mouse">
+          </div>
+          <h3>Razer DeathAdder V3</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹4,799</h3>
+            <del>₹5,999</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+
+        <div class="arrivals-card">
+          <div class="arrivals-discount">
+            -18%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+
+          <div class="arrivals-img">
+            <img src="image/mousepad.jpg" alt="mouse">
+          </div>
+          <h3>Razer DeathAdder V3</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹4,799</h3>
+            <del>₹5,999</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+
+        <div class="arrivals-card">
+          <div class="arrivals-discount">
+            -10%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+          <div class="arrivals-img">
+            <img src="image/mouse.jpg" alt="mouse">
+          </div>
+          <h3>Razer DeathAdder V3</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹4,799</h3>
+            <del>₹5,999</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+
+        <div class="arrivals-card">
+          <div class="arrivals-discount">
+            -22%
+          </div>
+          <button onclick="openwishlist()"><i class="fa-regular fa-heart"></i></button>
+          <div class="arrivals-img">
+            <img src="image/NFC.png" alt="mouse">
+          </div>
+          <h3>NFC 32inch curved monitor</h3>
+          <div class="rating">
+            ⭐⭐⭐⭐⭐ <span>(125)</span>
+          </div>
+          <div class="price">
+            <h3>₹9,799</h3>
+            <del>₹15,999</del>
+          </div>
+          <button>Add to Cart 🛒</button>
+          <button class="buy">Buy Now 🛍️</button>
+        </div>
+
+      </div>
+    </section>
+    <section class="products">
+      <h1></h1>
+    </section>
+    <section class="pramotion">
+      <div class="pramotion-img">
+        <img src="image/massage.png" alt="" />
+      </div>
+      <div class="pramotion-txt">
+        <span>STAY IN THE LOOP</span>
+        <h2>Subscribe & Get
+          <strong>Exclusive Deals</strong>
+        </h2>
+        <p>
+          Join our gaming community and get access to
+          exclusive offers, new launches and more.
+        </p>
+        <form class="pramotion-form">
+          <input type="email" class="input" placeholder="Enter your email address" />
+          <button class="subs-btn">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h2>PixelGear<span>X</span></h2>
+        <p>Your unlimate destination for gaming gear and accessories. Level up your game with PixelGearX</p>
+        <div class="social-icons">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#"><i class="fa-brands fa-discord"></i></a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h2>QUICK LINKS</h2>
+        <a href="#">Home</a>
+        <a href="#">Shop</a>
+        <a href="#">About Us</a>
+        <a href="#">Contant Us</a>
+        <a href="#">Track Order</a>
+        <a href="#">FAQs</a>
+      </div>
+      <div class="footer-column">
+        <h2>CATEGORIES</h2>
+        <a href="#">Gaming-peripherals</a>
+        <a href="#">Pc Components</a>
+        <a href="#">Gaming PC</a>
+        <a href="#">Console gaming</a>
+        <a href="#">Streaming Gears</a>
+        <a href="#">Chairs &Desks</a>
+      </div>
+      <div class="footer-column">
+        <h2>CUSTOMER SERVICE</h2>
+
+        <a href="#">Shipping Policy</a>
+        <a href="#">Return Policy</a>
+        <a href="#">Warranty Policy</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Support</a>
+      </div>
+
+
+      <!-- Contact -->
+      <div class="footer-column contact-column">
+        <h2>CONTACT US</h2>
+
+        <p>
+          <i class="fa-regular fa-envelope"></i>
+          support@pixelgearx.com
+        </p>
+
+        <p>
+          <i class="fa-solid fa-phone"></i>
+          +91 9266580698
+        </p>
+
+        <p>
+          <i class="fa-solid fa-location-dot"></i>
+          Delhi, India<br>
+          <span>110033</span>
+        </p>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 PixelGearX, All Rights Reserved</p>
+      <div class="payment-icon">
+        <img src="image/visa.jpg" alt="Visa">
+
+        <img src="image/mastercard.jpg" alt="Mastercard">
+
+        <img src="image/upi.jpg" alt="RuPay">
+
+        <img src="image/paytm.jpg" alt="Paytm">
+      </div>
+      <button><i class="fa-solid fa-chevron-up"></i></button>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+  <!-- jQuery (must load before script.js) -->
+  <script src="https://code.jquery.com/jquery-4.0.0.min.js"
+    integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao="
+    crossorigin="anonymous"></script>
+
+  <!-- Project JS -->
+  <script src="script.js" defer></script>
+</body>
+
+</html>
